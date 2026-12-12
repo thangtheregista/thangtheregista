@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Thang</h1>
-<h3 align="center">A passionate frontend developer from Vietnam</h3>
+<h3 align="center">A person from Vietnam</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=thangtheregista&label=Profile%20views&color=0e75b6&style=flat" alt="thangtheregista" /> </p>
 
